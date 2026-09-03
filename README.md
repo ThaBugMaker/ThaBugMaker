@@ -39,7 +39,7 @@ $ ideas_per_minute
 ## 📫 Hit Me Up
 - GitHub Issues: slide into my repos  
 - DM me on Twitter / Discord / anywhere really if you got memes or collabs  
-- Visit <a href="https://thabugmaker.netlify.app" target="_blank">Portfolio</a>
+- Visit <a href="https://v0idpress.netlify.app" target="_blank">Portfolio</a>
 
 ---
 
